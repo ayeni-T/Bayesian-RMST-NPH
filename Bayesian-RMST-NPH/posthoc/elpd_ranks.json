@@ -1,0 +1,118 @@
+{
+ "gastric": {
+  "qteg": 4,
+  "gg025": 7,
+  "gg075": 10,
+  "gam": 11,
+  "ggfree": 9,
+  "weib": 6,
+  "lnorm": 12,
+  "llogis": 1,
+  "ggarm": 2,
+  "ggc010": 3,
+  "ggc025": 5,
+  "ggc050": 8,
+  "_n": 12,
+  "_qteg_beats": [
+   "gam",
+   "weib",
+   "gg075",
+   "gg025"
+  ],
+  "_beats_qteg": [
+   "llogis",
+   "ggarm",
+   "ggc010"
+  ]
+ },
+ "ncog": {
+  "qteg": 9,
+  "gg025": 3,
+  "gg075": 10,
+  "gam": 12,
+  "ggfree": 5,
+  "weib": 11,
+  "lnorm": 2,
+  "llogis": 1,
+  "ggarm": 4,
+  "ggc010": 8,
+  "ggc025": 7,
+  "ggc050": 6,
+  "_n": 12,
+  "_qteg_beats": [
+   "gam",
+   "weib",
+   "gg075"
+  ],
+  "_beats_qteg": [
+   "gg025",
+   "ggfree",
+   "lnorm",
+   "llogis",
+   "ggarm",
+   "ggc010",
+   "ggc025",
+   "ggc050"
+  ]
+ },
+ "colon": {
+  "qteg": 9,
+  "gg025": 2,
+  "gg075": 10,
+  "gam": 11,
+  "ggfree": 4,
+  "weib": 12,
+  "lnorm": 1,
+  "llogis": 7,
+  "ggarm": 3,
+  "ggc010": 8,
+  "ggc025": 6,
+  "ggc050": 5,
+  "_n": 12,
+  "_qteg_beats": [
+   "gam",
+   "weib",
+   "gg075"
+  ],
+  "_beats_qteg": [
+   "gg025",
+   "ggfree",
+   "lnorm",
+   "llogis",
+   "ggarm",
+   "ggc010",
+   "ggc025",
+   "ggc050"
+  ]
+ },
+ "colon_rfs": {
+  "qteg": 9,
+  "gg025": 5,
+  "gg075": 11,
+  "gam": 12,
+  "ggfree": 3,
+  "weib": 10,
+  "lnorm": 1,
+  "llogis": 6,
+  "ggarm": 2,
+  "ggc010": 8,
+  "ggc025": 7,
+  "ggc050": 4,
+  "_n": 12,
+  "_qteg_beats": [
+   "gam",
+   "weib",
+   "gg075"
+  ],
+  "_beats_qteg": [
+   "gg025",
+   "ggfree",
+   "lnorm",
+   "llogis",
+   "ggarm",
+   "ggc010",
+   "ggc025",
+   "ggc050"
+  ]
+ }
+}

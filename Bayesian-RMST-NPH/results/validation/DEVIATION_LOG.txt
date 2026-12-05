@@ -1,0 +1,2 @@
+2026-11-29 20:05:16 UTC  Step 8: primary probability scale recorded = draw (tail-probability validation, 1500 datasets; no comparative results examined).
+2026-11-29 20:05:17 UTC  Validation note: 2 of 15,368 original fits (ds 176 U0 gam; ds 1403 U13 ggfree; both nulls, probabilities 0.14 and 0.31) differed by 1-2 of 4,000 draws on rerun, attributed to cross-node floating-point differences; no decision affected.

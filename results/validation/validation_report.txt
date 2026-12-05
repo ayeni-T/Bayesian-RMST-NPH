@@ -1,0 +1,41 @@
+Tail-probability validation (2026-11-29 20:05)
+datasets: 1500 of 1500 planned; dataset-model pairs: 15368
+regenerated data match stored event counts: 15368/15368
+original fits reproduced exactly: 15366/15368   <-- WARNING: every regenerated dataset and original fit should match; investigate before recording
+unresolved rate overall: 0.0051; by stratum: nulls 0.0017, tight 0.0033, small 0.0016, near 0.0063, extreme 0.0114
+numerical-validation claim: STRONG (<= 5% overall and <= 10% in every stratum)
+smooth probability meets 99% / 98% nulls / 95% near for every model: False
+   fails: gam all 0.9780 < 0.99
+   fails: gg025 all 0.9799 < 0.99
+   fails: gg075 all 0.9760 < 0.99
+   fails: ggfree all 0.9806 < 0.99
+   fails: llogis all 0.9886 < 0.99
+   fails: lnorm all 0.9807 < 0.99
+   fails: pe_q all 0.9889 < 0.99
+   fails: qteg all 0.9806 < 0.99
+   fails: weib all 0.9840 < 0.99
+   fails: gam near 0.9200 < 0.95
+   fails: gg025 near 0.9264 < 0.95
+   fails: gg075 near 0.9298 < 0.95
+   fails: ggfree near 0.9331 < 0.95
+   fails: lnorm near 0.9467 < 0.95
+   fails: qteg near 0.9333 < 0.95
+   fails: weib near 0.9400 < 0.95
+draw-based probability meets the same levels: False
+   fails: gam all 0.9559 < 0.99
+   fails: gg025 all 0.9565 < 0.99
+   fails: gg075 all 0.9459 < 0.99
+   fails: ggfree all 0.9599 < 0.99
+   fails: llogis all 0.9873 < 0.99
+   fails: lnorm all 0.9733 < 0.99
+   fails: pe_q all 0.9880 < 0.99
+   fails: qteg all 0.9593 < 0.99
+   fails: weib all 0.9719 < 0.99
+   fails: gam near 0.8600 < 0.95
+   fails: gg025 near 0.8696 < 0.95
+   fails: gg075 near 0.8294 < 0.95
+   fails: ggfree near 0.8662 < 0.95
+   fails: lnorm near 0.9133 < 0.95
+   fails: qteg near 0.8667 < 0.95
+   fails: weib near 0.8867 < 0.95
+PRIMARY PROBABILITY SCALE: draw  (neither meets the levels; draw-based used, disagreement reported as a limitation)
