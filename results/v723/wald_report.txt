@@ -1,0 +1,22 @@
+cells 70; event-count mismatches with stored datasets 0
+Type I error (one-sided 0.025): ML Wald vs conventional Bayesian rule, 20% censoring
+N1 n= 15  qteg: ML 0.044 / Bayes 0.015 gam: ML 0.043 / Bayes 0.019 lnorm: ML 0.043 / Bayes 0.020  KM 0.036
+N1 n= 30  qteg: ML 0.036 / Bayes 0.021 gam: ML 0.035 / Bayes 0.021 lnorm: ML 0.036 / Bayes 0.024  KM 0.031
+N1 n= 50  qteg: ML 0.032 / Bayes 0.025 gam: ML 0.032 / Bayes 0.024 lnorm: ML 0.031 / Bayes 0.025  KM 0.031
+N1 n=100  qteg: ML 0.029 / Bayes 0.025 gam: ML 0.028 / Bayes 0.023 lnorm: ML 0.027 / Bayes 0.023  KM 0.027
+N1 n=200  qteg: ML 0.025 / Bayes 0.024 gam: ML 0.025 / Bayes 0.023 lnorm: ML 0.023 / Bayes 0.021  KM 0.023
+N3 n= 15  qteg: ML 0.068 / Bayes 0.048 gam: ML 0.066 / Bayes 0.060 lnorm: ML 0.066 / Bayes 0.024  KM 0.036
+N3 n= 30  qteg: ML 0.083 / Bayes 0.085 gam: ML 0.082 / Bayes 0.099 lnorm: ML 0.077 / Bayes 0.045  KM 0.029
+N3 n= 50  qteg: ML 0.100 / Bayes 0.115 gam: ML 0.097 / Bayes 0.127 lnorm: ML 0.090 / Bayes 0.064  KM 0.030
+N3 n=100  qteg: ML 0.149 / Bayes 0.176 gam: ML 0.153 / Bayes 0.193 lnorm: ML 0.132 / Bayes 0.112  KM 0.028
+N3 n=200  qteg: ML 0.251 / Bayes 0.282 gam: ML 0.261 / Bayes 0.303 lnorm: ML 0.216 / Bayes 0.202  KM 0.026
+N4 n= 15  qteg: ML 0.065 / Bayes 0.040 gam: ML 0.063 / Bayes 0.052 lnorm: ML 0.061 / Bayes 0.023  KM 0.034
+N4 n= 30  qteg: ML 0.068 / Bayes 0.065 gam: ML 0.068 / Bayes 0.074 lnorm: ML 0.065 / Bayes 0.038  KM 0.031
+N4 n= 50  qteg: ML 0.082 / Bayes 0.091 gam: ML 0.081 / Bayes 0.102 lnorm: ML 0.075 / Bayes 0.054  KM 0.028
+N4 n=100  qteg: ML 0.125 / Bayes 0.141 gam: ML 0.126 / Bayes 0.154 lnorm: ML 0.111 / Bayes 0.095  KM 0.027
+N4 n=200  qteg: ML 0.196 / Bayes 0.220 gam: ML 0.207 / Bayes 0.241 lnorm: ML 0.169 / Bayes 0.156  KM 0.025
+U13 n= 15  qteg: ML 0.053 / Bayes 0.043 gam: ML 0.046 / Bayes 0.050 lnorm: ML 0.056 / Bayes 0.021  KM 0.038
+U13 n= 30  qteg: ML 0.054 / Bayes 0.060 gam: ML 0.047 / Bayes 0.062 lnorm: ML 0.057 / Bayes 0.036  KM 0.030
+U13 n= 50  qteg: ML 0.061 / Bayes 0.073 gam: ML 0.052 / Bayes 0.072 lnorm: ML 0.062 / Bayes 0.047  KM 0.028
+U13 n=100  qteg: ML 0.089 / Bayes 0.106 gam: ML 0.079 / Bayes 0.104 lnorm: ML 0.090 / Bayes 0.079  KM 0.030
+U13 n=200  qteg: ML 0.134 / Bayes 0.157 gam: ML 0.124 / Bayes 0.153 lnorm: ML 0.128 / Bayes 0.121  KM 0.025

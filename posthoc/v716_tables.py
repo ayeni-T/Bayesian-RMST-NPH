@@ -139,17 +139,19 @@ Method, censoring & Original & Recomputed (SE) & Original & Recomputed & A1 & A8
 
 # ---------------------------------------------------------------- threshold uncertainty
 tu = pd.read_csv(f"{V}/thresh_uncertainty.csv")
-mx = tu[(tu.scen == "MAX_OVER_NULLS") & (tu.setting == 20)]
 rows = []
-for m in ["qteg", "gam", "ggfree", "lnorm", "km", "rp"]:
-    cells = []
-    for n in (15, 50, 200):
-        x = mx[(mx.method == m) & (mx.nA == n)].iloc[0]
-        cells.append(f"{x.rej:.3f} ({x.rej_boot_q025:.3f}, {x.rej_boot_q975:.3f})")
-    rows.append(f"{NAME[m]} & " + " & ".join(cells) + "\\\\")
+for st in (20, 40):
+    rows.append(f"\\multicolumn{{4}}{{l}}{{\\textit{{{st}\\% censoring}}}}\\\\")
+    mx = tu[(tu.scen == "MAX_OVER_NULLS") & (tu.setting == st)]
+    for m in ["qteg", "gam", "ggfree", "lnorm", "km", "rp"]:
+        cells = []
+        for n in (15, 50, 200):
+            x = mx[(mx.method == m) & (mx.nA == n)].iloc[0]
+            cells.append(f"{x.rej:.3f} ({x.rej_boot_q025:.3f}, {x.rej_boot_q975:.3f})")
+        rows.append(f"{NAME[m]} & " + " & ".join(cells) + "\\\\")
 write("sim_thresh_unc", r"""\begin{table}[ht]
 \centering\small
-\caption{Uncertainty in the calibrated threshold (post hoc; 20\% censoring). Largest type I error over the six evaluation nulls at the estimated threshold, with the 2.5th and 97.5th percentiles of the same quantity when the threshold is re-estimated from 1{,}000 bootstrap resamples of the calibration replicates. The variation reflects calibration-sample uncertainty only; Monte Carlo error in each posterior probability is examined in Table~\ref{tab:tail}.}
+\caption{Uncertainty in the calibrated threshold (post hoc). Largest type I error over the six evaluation nulls at the estimated threshold, with the 2.5th and 97.5th percentiles of the same quantity when the threshold is re-estimated from 1{,}000 bootstrap resamples of the calibration replicates. The variation reflects calibration-sample uncertainty only; Monte Carlo error in each posterior probability is examined in Table~\ref{tab:tail}.}
 \label{tab:thresh_unc}
 \begin{tabular}{lrrr}
 \toprule

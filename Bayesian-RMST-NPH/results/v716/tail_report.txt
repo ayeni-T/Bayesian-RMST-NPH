@@ -1,9 +1,0 @@
-refits 608832/608832; sources {'is': 608827, 'lc': 5}; event-count mismatches 0
-audit fits 2261; exceeding the original threshold 0
-qteg n=200 c20: gamma 0.99975 -> 0.99952 (SE 0.00005); worst null N3 -> N3
-gg025 n=200 c20: gamma 0.99950 -> 0.99933 (SE 0.00008); worst null N3 -> N3
-gg075 n=200 c20: gamma 0.99975 -> 0.99957 (SE 0.00004); worst null N3 -> N3
-gam n=200 c20: gamma 0.99975 -> 0.99955 (SE 0.00004); worst null N3 -> N3
-ggfree n=200 c20: gamma 0.99975 -> 0.99951 (SE 0.00004); worst null N3 -> N3
-lnorm n=200 c20: gamma 0.99900 -> 0.99885 (SE 0.00011); worst null N3 -> N3
-gam n=200 c40: gamma 0.99900 -> 0.99875 (SE 0.00011); worst null N3 -> N3
